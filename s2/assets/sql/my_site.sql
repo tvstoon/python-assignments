@@ -5,5 +5,14 @@ create table users (
     bio varchar(500)
 );
 
-insert into users VALUES ('javad','mirzaei',20,'good man');
+drop TABLE users;
 
+insert into users VALUES ('nastaran','hoseini',20,'good man'),('maryam','mirzaei',78,'good wiman'),('saber','jafari',38,'good man');
+
+select * from users;
+
+select * from users where firs_name = 'matyam';
+
+delete from users;
+
+delete from users where last_name='jafari';
